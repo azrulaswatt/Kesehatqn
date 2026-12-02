@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Catatan Tubuhku</title>
+<meta name="theme-color" content="#1F7A52">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="gate" class="gate"></div>
+<div id="app" hidden>
+  <div id="syncbar" class="syncbar idle" role="status"><span class="dot"></span><span id="sync-text" style="flex:1"></span><button id="sync-btn" class="mini" aria-label="Sinkron sekarang">Sinkron</button><button id="lock-btn" class="mini" aria-label="Kunci">Kunci</button></div>
+  <main id="view"></main>
+  <nav id="nav" class="nav" aria-label="Menu utama"></nav>
+</div>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="print" class="print-only"></div>
+<script type="module" src="js/app.js"></script>
+<noscript>Aplikasi ini membutuhkan JavaScript.</noscript>
+</body>
+</html>
